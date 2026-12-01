@@ -1,5 +1,5 @@
 # sevenofhearts
-WT Mini Project
+
 
 Steps to Run this project:
 
